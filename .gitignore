@@ -1,0 +1,10 @@
+# Frontend/Backend ignored files
+ui/.env
+backend/.env
+rag-backend/
+rag-tut/
+node_modules/
+dist/
+__pycache__/
+*.log
+.DS_Store
