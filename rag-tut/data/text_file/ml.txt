@@ -1,0 +1,9 @@
+Machine Learning (ML) is a subset of artificial intelligence that focuses on building systems capable of learning from data and improving their performance over time without being explicitly programmed. Instead of following fixed instructions, machine learning models identify patterns in data and make predictions or decisions based on those patterns.
+
+There are three main types of machine learning: supervised learning, unsupervised learning, and reinforcement learning. In supervised learning, models are trained using labeled data, meaning the input comes with corresponding correct outputs. Common examples include classification and regression tasks. In unsupervised learning, the model works with unlabeled data and tries to identify hidden patterns or groupings, such as clustering. Reinforcement learning involves training an agent to make decisions by rewarding correct actions and penalizing incorrect ones.
+
+Machine learning is widely used in real-world applications such as recommendation systems, fraud detection, image and speech recognition, and natural language processing. For example, platforms like Netflix and Amazon use ML algorithms to recommend products or content based on user behavior.
+
+Popular tools and libraries used in machine learning include scikit-learn for traditional algorithms, TensorFlow and PyTorch for deep learning, and pandas and NumPy for data manipulation. The workflow typically involves data collection, preprocessing, model training, evaluation, and deployment.
+
+As data continues to grow exponentially, machine learning plays a crucial role in extracting meaningful insights and automating complex decision-making processes, making it a key technology in modern computing.
